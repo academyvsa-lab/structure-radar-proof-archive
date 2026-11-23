@@ -1,0 +1,104 @@
+{
+  "week": "2026-W47",
+  "window": {
+    "start_utc": "2026-11-16 00:00:00",
+    "end_utc": "2026-11-23 00:00:00"
+  },
+  "totals": {
+    "alerts": 508,
+    "hit_target": 293,
+    "hit_stop": 126,
+    "expired": 6,
+    "open": 83,
+    "ambiguous": 0
+  },
+  "resolved": {
+    "count": 419,
+    "wins": 293,
+    "losses": 126,
+    "win_rate": 0.6992840095465394
+  },
+  "targets": {
+    "t1_reached": 293,
+    "t2_reached": 0
+  },
+  "rr": {
+    "avg_t1": 4.936872146118721,
+    "avg_t2": 9.274657534246575,
+    "n_t1": 438,
+    "n_t2": 438
+  },
+  "by_market": {
+    "crypto": {
+      "total": 377,
+      "hit_target": 212,
+      "hit_stop": 84,
+      "expired": 3,
+      "open": 78
+    },
+    "equities": {
+      "total": 131,
+      "hit_target": 81,
+      "hit_stop": 42,
+      "expired": 3,
+      "open": 5
+    }
+  },
+  "by_tier": {
+    "pro": {
+      "total": 468,
+      "hit_target": 265,
+      "hit_stop": 115,
+      "expired": 6,
+      "open": 82
+    },
+    "starter": {
+      "total": 40,
+      "hit_target": 28,
+      "hit_stop": 11,
+      "expired": 0,
+      "open": 1
+    }
+  },
+  "by_setup_type": {
+    "Break + Retest": {
+      "total": 271,
+      "resolved": 253,
+      "wins": 186,
+      "t2": 0
+    },
+    "Liquidity Sweep + Reclaim": {
+      "total": 237,
+      "resolved": 166,
+      "wins": 107,
+      "t2": 0
+    }
+  },
+  "by_timeframe": {
+    "H1": {
+      "total": 424,
+      "resolved": 345,
+      "wins": 246
+    },
+    "H4": {
+      "total": 84,
+      "resolved": 74,
+      "wins": 47
+    }
+  },
+  "validation_v2": {
+    "median_resolution_seconds": 2964.0,
+    "avg_resolution_seconds": 12589.379474940333,
+    "fastest_resolution_seconds": 257.0,
+    "slowest_resolution_seconds": 172741.0,
+    "longest_open_seconds": 604425.0,
+    "max_consecutive_losses": 10,
+    "max_consecutive_wins": 24,
+    "unmapped_status_events": 17635
+  },
+  "integrity": {
+    "ledger_slice_sha256": "0fa2d32871783f0487bff1c34bc864f9338e993076631b5b61e4ebc067e0479d",
+    "generated_at_utc": "2026-11-23 00:00:00",
+    "engine_version": "v2"
+  }
+}
