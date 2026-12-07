@@ -1,6 +1,43 @@
 {
-  "generated_at_utc": "2026-11-30 00:10:06",
+  "generated_at_utc": "2026-12-07 00:10:05",
   "weeks": [
+    {
+      "week": "2026-W49",
+      "totals": {
+        "alerts": 417,
+        "hit_target": 278,
+        "hit_stop": 72,
+        "expired": 9,
+        "open": 58,
+        "ambiguous": 0
+      },
+      "resolved": {
+        "count": 350,
+        "wins": 278,
+        "losses": 72,
+        "win_rate": 0.7942857142857143
+      },
+      "validation_v2": {
+        "median_resolution_seconds": 843.5,
+        "avg_resolution_seconds": 15678.228571428572,
+        "fastest_resolution_seconds": 248.0,
+        "slowest_resolution_seconds": 244744.0,
+        "longest_open_seconds": 565111.0,
+        "max_consecutive_losses": 5,
+        "max_consecutive_wins": 83,
+        "unmapped_status_events": 18389
+      },
+      "targets": {
+        "t1_reached": 278,
+        "t2_reached": 0
+      },
+      "rr": {
+        "avg_t1": 13.405254691689008,
+        "avg_t2": 25.212225201072386,
+        "n_t1": 373,
+        "n_t2": 373
+      }
+    },
     {
       "week": "2026-W48",
       "totals": {
